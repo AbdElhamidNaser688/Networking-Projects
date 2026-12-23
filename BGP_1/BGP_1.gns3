@@ -1,0 +1,536 @@
+{
+    "auto_close": true,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "BGP_1",
+    "project_id": "e737e965-a598-4436-bf3b-e87cde61c33f",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": true,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "436441b7-45d9-4eaf-b8a3-b6a4d3cb9dc1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"784\" height=\"289\"><rect width=\"784\" height=\"289\" fill=\"#00aaff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -364,
+                "y": -322,
+                "z": 0
+            },
+            {
+                "drawing_id": "3db6a98a-6716-4b53-b1ab-4dca7dcdf364",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"200.0\" height=\"200.0\"><ellipse cx=\"100\" rx=\"100\" cy=\"100\" ry=\"100\" fill=\"#aa5500\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": -368,
+                "y": 156,
+                "z": 0
+            },
+            {
+                "drawing_id": "f5836d58-617d-40d7-81cc-2fecc9c6b6ed",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"200.0\" height=\"200.0\"><ellipse cx=\"100\" rx=\"100\" cy=\"100\" ry=\"100\" fill=\"#0055ff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#000000\" /></svg>",
+                "x": 222,
+                "y": 136,
+                "z": 0
+            },
+            {
+                "drawing_id": "3defe47f-5abf-4149-b5b9-f5610c3f33cd",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">10.0.0.1 </text></svg>",
+                "x": -276,
+                "y": -24,
+                "z": 2
+            },
+            {
+                "drawing_id": "86d54776-477a-4331-bde4-ff3d1e5cbfaf",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">10.0.0.2 </text></svg>",
+                "x": -295,
+                "y": 131,
+                "z": 2
+            },
+            {
+                "drawing_id": "e51fc107-429e-439b-84fe-a9bdf2eed600",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">11.0.0.1 </text></svg>",
+                "x": 298,
+                "y": -20,
+                "z": 2
+            },
+            {
+                "drawing_id": "2484719b-c91d-4344-b0de-8a6615366804",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">11.0.0.2 </text></svg>",
+                "x": 301,
+                "y": 104,
+                "z": 2
+            },
+            {
+                "drawing_id": "c16b320c-97f5-476f-83a5-b61b7af568e5",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"12\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\"> </text></svg>",
+                "x": -429,
+                "y": -217,
+                "z": 2
+            },
+            {
+                "drawing_id": "685ae157-14df-49dd-80ad-df23f690cdf1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">17.0.0.1 </text></svg>",
+                "x": -230,
+                "y": -148,
+                "z": 2
+            },
+            {
+                "drawing_id": "3c195c66-b37d-4ea0-8235-37000d8265de",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">17.0.0.2 </text></svg>",
+                "x": -67,
+                "y": -244,
+                "z": 2
+            },
+            {
+                "drawing_id": "81e8e9f0-ef57-4d2b-bd17-62952e5cae86",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">18.0.0.1 </text></svg>",
+                "x": 100,
+                "y": -216,
+                "z": 2
+            },
+            {
+                "drawing_id": "ebbbb49d-7839-4d60-b552-777f4a27f737",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">18.0.0.2 </text></svg>",
+                "x": 225,
+                "y": -137,
+                "z": 2
+            },
+            {
+                "drawing_id": "a709e571-3de2-418d-bb67-c079a792939e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"64\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">AS 100 </text></svg>",
+                "x": 29,
+                "y": -114,
+                "z": 2
+            },
+            {
+                "drawing_id": "69a9b745-296a-45f8-a368-31fe5f0413ec",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"46\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">AS 1 </text></svg>",
+                "x": -219,
+                "y": 242,
+                "z": 2
+            },
+            {
+                "drawing_id": "8c88364c-fad7-4243-a434-ef17192606c0",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"46\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">AS 2 </text></svg>",
+                "x": 378,
+                "y": 239,
+                "z": 2
+            },
+            {
+                "drawing_id": "a0ac762b-523a-4487-8ed4-98971db562d1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"194\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">Loopback 202.202.202.0 </text></svg>",
+                "x": -357,
+                "y": 320,
+                "z": 2
+            },
+            {
+                "drawing_id": "b27b5117-daad-4140-a26b-6a28d0b0dec7",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"194\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">Loopback 200.200.200.0 </text></svg>",
+                "x": 235,
+                "y": 302,
+                "z": 2
+            },
+            {
+                "drawing_id": "5dbbc12c-09d9-4816-a9ef-86a510e08070",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"289\" height=\"30\"><text font-family=\"Segoe UI\" font-size=\"12.0\" font-weight=\"bold\" fill=\"#ffffff\" fill-opacity=\"1.0\">default-information originate always </text></svg>",
+                "x": -99,
+                "y": 23,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "0ea17cf1-f8e1-4737-b1cf-0433b0ad581a",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/0",
+                            "x": 25,
+                            "y": 63
+                        },
+                        "node_id": "2fec2f1d-2f65-43ed-a658-ae34fb328306",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/0",
+                            "x": 4,
+                            "y": -42
+                        },
+                        "node_id": "d3d8087e-986c-454e-891f-34d07372dc5e",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "558a27fb-4f7e-496a-a8eb-daa59396a451",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/1",
+                            "x": 60,
+                            "y": 3
+                        },
+                        "node_id": "2fec2f1d-2f65-43ed-a658-ae34fb328306",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/0",
+                            "x": -9,
+                            "y": 43
+                        },
+                        "node_id": "f7094615-6cb1-4dae-ba09-171a12e39076",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "24a9358d-169a-4758-8b64-1a14a1210d67",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/1",
+                            "x": 57,
+                            "y": 47
+                        },
+                        "node_id": "f7094615-6cb1-4dae-ba09-171a12e39076",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/1",
+                            "x": -49,
+                            "y": -4
+                        },
+                        "node_id": "cdd22427-c92b-42e1-b210-1b92e047c4f6",
+                        "port_number": 1
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "d4a3eba4-2eca-470a-8c94-15018072e940",
+                "link_style": {
+                    "color": "#000000",
+                    "type": 1,
+                    "width": 2
+                },
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/0",
+                            "x": 12,
+                            "y": 64
+                        },
+                        "node_id": "cdd22427-c92b-42e1-b210-1b92e047c4f6",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                            "text": "e0/0",
+                            "x": 24,
+                            "y": -16
+                        },
+                        "node_id": "b27d84af-edfa-4965-8066-26c7ce5b7822",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "vm",
+                "console": 5001,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 48,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "IOU2",
+                    "x": 2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "IOU2",
+                "node_id": "2fec2f1d-2f65-43ed-a658-ae34fb328306",
+                "node_type": "iou",
+                "port_name_format": "Ethernet{segment0}/{port0}",
+                "port_segment_size": 4,
+                "properties": {
+                    "application_id": 1,
+                    "ethernet_adapters": 4,
+                    "l1_keepalives": false,
+                    "md5sum": "6c587cdfd5056078e70b3f6c26800d66",
+                    "nvram": 256,
+                    "path": "x86_64_crb_linux_l2-adventerprisek9-ms.iol",
+                    "ram": 1024,
+                    "serial_adapters": 0,
+                    "usage": "",
+                    "use_default_iou_values": false
+                },
+                "symbol": ":/symbols/multilayer_switch.svg",
+                "template_id": "63058a82-a1dd-4321-ab95-6526d87ab417",
+                "width": 51,
+                "x": -287,
+                "y": -116,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5003,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 48,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "IOU4",
+                    "x": 2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "IOU4",
+                "node_id": "d3d8087e-986c-454e-891f-34d07372dc5e",
+                "node_type": "iou",
+                "port_name_format": "Ethernet{segment0}/{port0}",
+                "port_segment_size": 4,
+                "properties": {
+                    "application_id": 2,
+                    "ethernet_adapters": 4,
+                    "l1_keepalives": false,
+                    "md5sum": "6c587cdfd5056078e70b3f6c26800d66",
+                    "nvram": 256,
+                    "path": "x86_64_crb_linux_l2-adventerprisek9-ms.iol",
+                    "ram": 1024,
+                    "serial_adapters": 0,
+                    "usage": "",
+                    "use_default_iou_values": false
+                },
+                "symbol": ":/symbols/multilayer_switch.svg",
+                "template_id": "63058a82-a1dd-4321-ab95-6526d87ab417",
+                "width": 51,
+                "x": -291,
+                "y": 226,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5004,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 48,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "IOU5",
+                    "x": 2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "IOU5",
+                "node_id": "b27d84af-edfa-4965-8066-26c7ce5b7822",
+                "node_type": "iou",
+                "port_name_format": "Ethernet{segment0}/{port0}",
+                "port_segment_size": 4,
+                "properties": {
+                    "application_id": 3,
+                    "ethernet_adapters": 4,
+                    "l1_keepalives": false,
+                    "md5sum": "6c587cdfd5056078e70b3f6c26800d66",
+                    "nvram": 256,
+                    "path": "x86_64_crb_linux_l2-adventerprisek9-ms.iol",
+                    "ram": 1024,
+                    "serial_adapters": 0,
+                    "usage": "",
+                    "use_default_iou_values": false
+                },
+                "symbol": ":/symbols/multilayer_switch.svg",
+                "template_id": "63058a82-a1dd-4321-ab95-6526d87ab417",
+                "width": 51,
+                "x": 300,
+                "y": 218,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5000,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 48,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "IOU1",
+                    "x": 2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "IOU1",
+                "node_id": "f7094615-6cb1-4dae-ba09-171a12e39076",
+                "node_type": "iou",
+                "port_name_format": "Ethernet{segment0}/{port0}",
+                "port_segment_size": 4,
+                "properties": {
+                    "application_id": 4,
+                    "ethernet_adapters": 4,
+                    "l1_keepalives": false,
+                    "md5sum": "6c587cdfd5056078e70b3f6c26800d66",
+                    "nvram": 256,
+                    "path": "x86_64_crb_linux_l2-adventerprisek9-ms.iol",
+                    "ram": 1024,
+                    "serial_adapters": 0,
+                    "usage": "",
+                    "use_default_iou_values": false
+                },
+                "symbol": ":/symbols/multilayer_switch.svg",
+                "template_id": "63058a82-a1dd-4321-ab95-6526d87ab417",
+                "width": 51,
+                "x": 34,
+                "y": -296,
+                "z": 1
+            },
+            {
+                "compute_id": "vm",
+                "console": 5002,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 48,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: Segoe UI;font-size: 12.0;font-weight: bold;fill: #ffffff;fill-opacity: 1.0;",
+                    "text": "IOU3",
+                    "x": 2,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "IOU3",
+                "node_id": "cdd22427-c92b-42e1-b210-1b92e047c4f6",
+                "node_type": "iou",
+                "port_name_format": "Ethernet{segment0}/{port0}",
+                "port_segment_size": 4,
+                "properties": {
+                    "application_id": 5,
+                    "ethernet_adapters": 4,
+                    "l1_keepalives": false,
+                    "md5sum": "6c587cdfd5056078e70b3f6c26800d66",
+                    "nvram": 256,
+                    "path": "x86_64_crb_linux_l2-adventerprisek9-ms.iol",
+                    "ram": 1024,
+                    "serial_adapters": 0,
+                    "usage": "",
+                    "use_default_iou_values": false
+                },
+                "symbol": ":/symbols/multilayer_switch.svg",
+                "template_id": "63058a82-a1dd-4321-ab95-6526d87ab417",
+                "width": 51,
+                "x": 295,
+                "y": -103,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.61",
+    "zoom": 100
+}
